@@ -1,1 +1,1 @@
-Welcome to the scripts wiki!
+how do i delete this
